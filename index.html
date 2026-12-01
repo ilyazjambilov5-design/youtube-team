@@ -65,17 +65,13 @@ h2{font-size:18px;margin:0 0 10px}
 .shift .pb{height:5px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden}.shift .pb i{display:block;height:100%;background:var(--or)}
 .night{position:absolute;inset:0;background:rgba(8,10,30,.72);display:none;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:clamp(14px,2.4vw,30px);text-align:center;z-index:2}
 .night.on{display:flex}
-body.wall header,body.wall .band,body.wall .shift{display:none!important}
+body.wall header,body.wall .band,body.wall .big-timer{display:none!important}
 body.wall{margin:0;overflow:hidden;height:100vh;background:#14110f}
-body.wall .stage{position:fixed;top:0;left:0;margin:0;border-radius:0;aspect-ratio:auto;height:100vh;width:177.78vh;animation:pan 90s ease-in-out infinite alternate}
-@keyframes pan{from{transform:translateX(0)}to{transform:translateX(calc(100vw - 177.78vh))}}
-@media(orientation:landscape){body.wall .stage{width:100vw;height:56.25vw;top:50%;transform:translateY(-50%);animation:none}}
-body.wall .vig{background:linear-gradient(rgba(0,0,0,.28),rgba(0,0,0,.12) 40%,rgba(0,0,0,.35))}
-body.wall .night{font-size:0}
-body.wall .lbl,body.wall .bub,body.wall .tvtag{font-size:clamp(9px,1.35vh,14px)}
-body.wall .big-timer{display:block!important;position:fixed;left:50%;bottom:23%;transform:translateX(-50%);background:rgba(20,17,15,.82);border-radius:16px;padding:6px 16px;z-index:5;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.4)}
-body.wall .big-timer b{font-size:clamp(22px,4vh,40px)}body.wall .big-timer span{font-size:clamp(11px,1.5vh,15px)}
-@media(prefers-reduced-motion:reduce){body.wall .stage{animation:none}}
+body.wall .stage{position:fixed;left:50%;top:50%;margin:0;border-radius:12px;aspect-ratio:auto;width:min(100vw,177.78vh);height:calc(min(100vw,177.78vh)*.5625);transform:translate(-50%,-50%)}
+@media(orientation:portrait){body.wall .stage{width:min(100vh,177.78vw);height:calc(min(100vh,177.78vw)*.5625);transform:translate(-50%,-50%) rotate(90deg)}}
+body.wall .lbl,body.wall .bub,body.wall .tvtag{font-size:clamp(8px,1.3vmax,13px)}
+body.wall .shift{font-size:clamp(9px,1.5vmax,15px)}
+
 .big-timer{display:none;text-align:center;padding:18px 10px;color:#fff;font-weight:800}.big-timer b{display:block;font-size:clamp(34px,12vw,72px);font-variant-numeric:tabular-nums;line-height:1.05}.big-timer span{color:var(--mut);font-size:16px}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 </style>
