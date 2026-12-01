@@ -65,8 +65,12 @@ h2{font-size:18px;margin:0 0 10px}
 .shift .pb{height:5px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden}.shift .pb i{display:block;height:100%;background:var(--or)}
 .night{position:absolute;inset:0;background:rgba(8,10,30,.72);display:none;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:clamp(14px,2.4vw,30px);text-align:center;z-index:2}
 .night.on{display:flex}
-body.wall header,body.wall .band{display:none}body.wall{min-height:100vh;display:flex;flex-direction:column;justify-content:center;background:#14110f}
-body.wall .stage{margin:0;border-radius:0}body.wall .shift{display:none}body.wall .big-timer{display:block}
+body.wall header,body.wall .band,body.wall .big-timer{display:none!important}
+body.wall{margin:0;overflow:hidden;height:100vh;background:#14110f}
+body.wall .stage{position:fixed;left:50%;top:50%;margin:0;border-radius:0;aspect-ratio:auto;width:max(100vw,177.78vh);height:calc(max(100vw,177.78vh)*.5625);transform:translate(-50%,-50%)}
+@media(orientation:portrait){body.wall .stage{width:max(100vh,177.78vw);height:calc(max(100vh,177.78vw)*.5625);transform:translate(-50%,-50%) rotate(90deg)}}
+body.wall .lbl,body.wall .bub,body.wall .tvtag{font-size:clamp(8px,1.4vmax,14px)}
+body.wall .shift{left:3%;bottom:6%;font-size:clamp(9px,1.6vmax,16px)}
 .big-timer{display:none;text-align:center;padding:18px 10px;color:#fff;font-weight:800}.big-timer b{display:block;font-size:clamp(34px,12vw,72px);font-variant-numeric:tabular-nums;line-height:1.05}.big-timer span{color:var(--mut);font-size:16px}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 </style>
